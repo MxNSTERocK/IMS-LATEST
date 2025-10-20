@@ -3321,9 +3321,6 @@ ini_set('display_errors', 1);
             modal.show();
         };
 
-        window.displayDevices = function(devices, deviceType, pcSetName) {
-            const tableBody = document.getElementById('deviceTableBody');
-            tableBody.innerHTML = '';
 
             if (!devices || devices.length === 0) {
                 tableBody.innerHTML = `
